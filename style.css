@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&family=Mulish:wght@500;700&display=swap');
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #191466 0%, #4e54c8 55%, #8de5e6 100%);
+  font-family: 'Manrope', 'Mulish', Arial, sans-serif;
+}
+
+.unique-login {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+form {
+  background: rgba(255,255,255,.91);
+  border-radius: 1.1rem;
+  box-shadow: 0 7px 32px rgba(33,50,120,0.14);
+  padding: 2.3rem 2.2rem 2.7rem 2.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 300px;
+}
+h1 {
+  font-family: 'Manrope', sans-serif;
+  color: #3538a9;
+  font-size: 2rem;
+  margin-bottom: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+input {
+  width: 210px;
+  padding: .75rem 1rem;
+  margin-bottom: .8rem;
+  border: 1.5px solid #4e54c8;
+  border-radius: .46rem;
+  font-size: 1.05rem;
+  font-family: 'Mulish', Arial, sans-serif;
+  color: #25253a;
+  background: #eaf0ff;
+}
+input:focus {
+  outline: 2px solid #8de5e6;
+  background: #fafdff;
+}
+button {
+  width: 100%;
+  background: linear-gradient(90deg,#191466 0%,#4e54c8 100%);
+  color: #fff;
+  border: none;
+  padding: .85rem 0;
+  border-radius: .7rem;
+  font-weight: 700;
+  font-family: 'Manrope', Arial, sans-serif;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: .7rem;
+  transition: background .17s;
+  box-shadow: 0 2px 12px rgba(33,70,120,.10);
+}
+button:hover { background: linear-gradient(90deg,#3b3887 30%,#107fa9 100%);}
+#errorMsg {
+  color: #d02244;
+  min-height: 1.3rem;
+  margin-top: 3px;
+  font-weight: 700;
+  font-size: 1rem;
+}
